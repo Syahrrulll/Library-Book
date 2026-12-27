@@ -1,1 +1,10 @@
 .env
+
+# --- tambahan audit README ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env.*
+!.env.example
+.DS_Store
